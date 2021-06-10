@@ -1,0 +1,81 @@
+[debug] [2021-06-10T07:57:00.875Z] ----------------------------------------------------------------------
+[debug] [2021-06-10T07:57:00.881Z] Command:       D:\Projects\public\firebase-tools-instant-win.exe C:\Users\Anonymous\.cache\firebase\tools\lib\node_modules\firebase-tools\lib\bin\firebase emulators:start
+[debug] [2021-06-10T07:57:00.881Z] CLI Version:   9.12.1
+[debug] [2021-06-10T07:57:00.882Z] Platform:      win32
+[debug] [2021-06-10T07:57:00.882Z] Node Version:  v12.18.1
+[debug] [2021-06-10T07:57:00.883Z] Time:          Thu Jun 10 2021 00:57:00 GMT-0700 (Pacific Daylight Time)
+[debug] [2021-06-10T07:57:00.884Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2021-06-10T07:57:00.924Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2021-06-10T07:57:00.925Z] > authorizing via signed-in user (saimulislam2002@gmail.com)
+[info] i  emulators: Starting emulators: hosting {"metadata":{"emulator":{"name":"hub"},"message":"Starting emulators: hosting"}}
+[warn] !  emulators: It seems that you are running multiple instances of the emulator suite for project zshop-ccbed. This may result in unexpected behavior. 
+[debug] [2021-06-10T07:57:03.006Z] [hub] writing locator at C:\Users\ANONYM~1\AppData\Local\Temp\hub-zshop-ccbed.json
+[debug] [2021-06-10T07:57:05.076Z] >>> [apiv2][query] GET https://firebasehosting.googleapis.com/v1beta1/projects/zshop-ccbed/sites 
+[debug] [2021-06-10T07:57:06.656Z] <<< [apiv2][status] GET https://firebasehosting.googleapis.com/v1beta1/projects/zshop-ccbed/sites 200
+[debug] [2021-06-10T07:57:06.656Z] <<< [apiv2][body] GET https://firebasehosting.googleapis.com/v1beta1/projects/zshop-ccbed/sites {"sites":[{"name":"projects/742723823801/sites/zshop-ccbed","defaultUrl":"https://zshop-ccbed.web.app","appId":"1:742723823801:web:eb056cd3e0fcdba7825368","type":"DEFAULT_SITE"}]}
+[debug] [2021-06-10T07:57:06.657Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/zshop-ccbed/webApps/1:742723823801:web:eb056cd3e0fcdba7825368/config [none]
+[debug] [2021-06-10T07:57:08.020Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/zshop-ccbed/webApps/1:742723823801:web:eb056cd3e0fcdba7825368/config 200
+[debug] [2021-06-10T07:57:08.020Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/zshop-ccbed/webApps/1:742723823801:web:eb056cd3e0fcdba7825368/config {"projectId":"zshop-ccbed","appId":"1:742723823801:web:eb056cd3e0fcdba7825368","storageBucket":"zshop-ccbed.appspot.com","locationId":"asia-south1","apiKey":"AIzaSyAPSCxJfJoloJjrx9DiJ3AcOxySjacuadY","authDomain":"zshop-ccbed.firebaseapp.com","messagingSenderId":"742723823801","measurementId":"G-QWFM11LDZP"}
+[info] i  hosting: Serving hosting files from: public {"metadata":{"emulator":{"name":"hosting"},"message":"Serving hosting files from: \u001b[1mpublic\u001b[22m"}}
+[info] +  hosting: Local server: http://localhost:6001 {"metadata":{"emulator":{"name":"hosting"},"message":"Local server: \u001b[4m\u001b[1mhttp://localhost:6001\u001b[22m\u001b[24m"}}
+[warn] !  emulators: The Emulator UI requires a project ID to start. Configure your default project with 'firebase use' or pass the --project flag. {"metadata":{"emulator":{"name":"hub"},"message":"The Emulator UI requires a project ID to start. Configure your default project with 'firebase use' or pass the --project flag."}}
+[info] 
+┌─────────────────────────────────────────────────────────────┐
+│ ✔  All emulators ready! It is now safe to connect your app. │
+└─────────────────────────────────────────────────────────────┘
+
+┌──────────┬────────────────┐
+│ Emulator │ Host:Port      │
+├──────────┼────────────────┤
+│ Hosting  │ localhost:6001 │
+└──────────┴────────────────┘
+  Emulator Hub running at localhost:4400
+  Other reserved ports: None
+
+Issues? Report them at https://github.com/firebase/firebase-tools/issues and attach the *-debug.log files.
+ 
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:19 +0000] "HEAD / HTTP/1.1" 200 4526 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:19 +0000] \"HEAD / HTTP/1.1\" 200 4526 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:28 +0000] "GET / HTTP/1.1" 200 4526 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:28 +0000] \"GET / HTTP/1.1\" 200 4526 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:28.771Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-app.js [none]
+[debug] [2021-06-10T07:57:28.784Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-auth.js [none]
+[debug] [2021-06-10T07:57:28.972Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-database.js [none]
+[debug] [2021-06-10T07:57:28.980Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-auth.js 200
+[debug] [2021-06-10T07:57:28.980Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-auth.js [stream]
+[debug] [2021-06-10T07:57:28.987Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-app.js 200
+[debug] [2021-06-10T07:57:28.988Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-app.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:28 +0000] "GET /__/firebase/8.6.5/firebase-app.js HTTP/1.1" 200 6939 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:28 +0000] \"GET /__/firebase/8.6.5/firebase-app.js HTTP/1.1\" 200 6939 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:28.993Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-firestore.js [none]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-auth.js HTTP/1.1" 200 56848 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-auth.js HTTP/1.1\" 200 56848 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:29.091Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-functions.js [none]
+[debug] [2021-06-10T07:57:29.105Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-messaging.js [none]
+[debug] [2021-06-10T07:57:29.132Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-database.js 200
+[debug] [2021-06-10T07:57:29.132Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-database.js [stream]
+[debug] [2021-06-10T07:57:29.153Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-firestore.js 200
+[debug] [2021-06-10T07:57:29.154Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-firestore.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-database.js HTTP/1.1" 200 52254 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-database.js HTTP/1.1\" 200 52254 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:29.274Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-messaging.js 200
+[debug] [2021-06-10T07:57:29.274Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-messaging.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-messaging.js HTTP/1.1" 200 10868 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-messaging.js HTTP/1.1\" 200 10868 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:29.281Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-functions.js 200
+[debug] [2021-06-10T07:57:29.281Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-functions.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-functions.js HTTP/1.1" 200 10857 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-functions.js HTTP/1.1\" 200 10857 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-firestore.js HTTP/1.1" 200 92932 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-firestore.js HTTP/1.1\" 200 92932 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:29.326Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-storage.js [none]
+[debug] [2021-06-10T07:57:29.485Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-analytics.js [none]
+[debug] [2021-06-10T07:57:29.488Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-storage.js 200
+[debug] [2021-06-10T07:57:29.488Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-storage.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-storage.js HTTP/1.1" 200 12298 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-storage.js HTTP/1.1\" 200 12298 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:29.645Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-analytics.js 200
+[debug] [2021-06-10T07:57:29.645Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-analytics.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] "GET /__/firebase/8.6.5/firebase-analytics.js HTTP/1.1" 200 10768 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:29 +0000] \"GET /__/firebase/8.6.5/firebase-analytics.js HTTP/1.1\" 200 10768 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:30.056Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-remote-config.js [none]
+[debug] [2021-06-10T07:57:30.214Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-remote-config.js 200
+[debug] [2021-06-10T07:57:30.215Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-remote-config.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:30 +0000] "GET /__/firebase/8.6.5/firebase-remote-config.js HTTP/1.1" 200 36901 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:30 +0000] \"GET /__/firebase/8.6.5/firebase-remote-config.js HTTP/1.1\" 200 36901 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:30.420Z] >>> [apiv2][query] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-performance.js [none]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:30 +0000] "GET /__/firebase/init.js?useEmulator=true HTTP/1.1" 200 - "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:30 +0000] \"GET /__/firebase/init.js?useEmulator=true HTTP/1.1\" 200 - \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[debug] [2021-06-10T07:57:31.049Z] <<< [apiv2][status] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-performance.js 200
+[debug] [2021-06-10T07:57:31.049Z] <<< [apiv2][body] GET https://www.gstatic.com/firebasejs/8.6.5/firebase-performance.js [stream]
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:31 +0000] "GET /__/firebase/8.6.5/firebase-performance.js HTTP/1.1" 200 11644 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:31 +0000] \"GET /__/firebase/8.6.5/firebase-performance.js HTTP/1.1\" 200 11644 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
+[info] i  hosting: 127.0.0.1 - - [10/Jun/2021:07:57:32 +0000] "GET /favicon.ico HTTP/1.1" 404 1808 "http://localhost:6001/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41" {"metadata":{"emulator":{"name":"hosting"},"message":"127.0.0.1 - - [10/Jun/2021:07:57:32 +0000] \"GET /favicon.ico HTTP/1.1\" 404 1808 \"http://localhost:6001/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.77 Safari/537.36 Edg/91.0.864.41\""}}
